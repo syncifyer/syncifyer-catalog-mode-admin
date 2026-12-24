@@ -1,0 +1,31 @@
+{
+  "name": "syncifyer-catalog-mode-admin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "description": "React admin app for Syncifyer Catalog Mode (built into the WordPress plugin). UI: @syncifyer/react.",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && vite build",
+    "build:plugin": "npm run build && node scripts/copy-to-plugin.mjs"
+  },
+  "dependencies": {
+    "@syncifyer/react": "1.0.1",
+    "axios": "^1.9.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.81.0",
+    "react-router-dom": "^7.6.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.17",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

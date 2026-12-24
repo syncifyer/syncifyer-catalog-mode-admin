@@ -1,0 +1,204 @@
+/* App-level layout helpers (values from the UI package theme). */
+.synccm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--sy-space-4);
+  margin-bottom: var(--sy-space-4);
+}
+
+.synccm-stat-label {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-sm);
+}
+.synccm-stat-value {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: var(--sy-space-1);
+  color: var(--sy-color-text);
+}
+.synccm-stat-hint {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-xs);
+  margin-top: var(--sy-space-1);
+}
+.synccm-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sy-space-4);
+}
+.synccm-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sy-space-3);
+  margin-bottom: var(--sy-space-4);
+}
+.synccm-toolbar-search {
+  flex: 1 1 240px;
+  max-width: 360px;
+}
+.synccm-muted {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-sm);
+}
+.synccm-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sy-space-3);
+  margin-top: var(--sy-space-4);
+}
+.synccm-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--sy-space-3);
+}
+
+.synccm-toolbar-select {
+  width: 180px;
+}
+
+.synccm-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.synccm-scroll table {
+  min-width: 640px;
+}
+
+/* Fields */
+.synccm-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sy-space-1);
+  min-width: 0;
+}
+.synccm-field__label {
+  font-weight: 600;
+  font-size: var(--sy-font-size-sm);
+  color: var(--sy-color-text);
+}
+.synccm-field--narrow {
+  width: 240px;
+  max-width: 100%;
+}
+.synccm-row--top {
+  align-items: flex-start;
+}
+.synccm-grow {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+.synccm-spacer {
+  flex: 1;
+}
+.synccm-attr-name {
+  padding-top: 8px;
+  font-weight: 600;
+}
+
+.synccm-iconbtn {
+  min-width: 32px;
+  padding-left: 6px !important;
+  padding-right: 6px !important;
+}
+
+/* Rules list */
+.synccm-rule {
+  display: flex;
+  align-items: center;
+  gap: var(--sy-space-3);
+  padding: var(--sy-space-3) 0;
+  border-bottom: 1px solid var(--sy-color-border);
+}
+.synccm-rule:last-child {
+  border-bottom: 0;
+}
+.synccm-rule__main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.synccm-rule__name {
+  font-weight: 600;
+  color: var(--sy-color-text);
+}
+.synccm-rule__summary {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-sm);
+  margin-top: 2px;
+}
+.synccm-rule__order {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-sm);
+  width: 24px;
+  text-align: center;
+  flex: none;
+}
+.synccm-sentence {
+  padding: var(--sy-space-3) var(--sy-space-4);
+  border-radius: var(--sy-radius-md, 8px);
+  background: var(--sy-color-surface-muted, #f6f7f7);
+  font-size: var(--sy-font-size-md, 14px);
+  line-height: 1.5;
+}
+
+/* Enquiry detail */
+.synccm-dl {
+  display: grid;
+  grid-template-columns: minmax(120px, 30%) 1fr;
+  gap: var(--sy-space-2) var(--sy-space-4);
+  margin: 0;
+}
+.synccm-dl dt {
+  color: var(--sy-color-text-muted);
+  font-size: var(--sy-font-size-sm);
+}
+.synccm-dl dd {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.synccm-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 80px;
+}
+.synccm-bars span {
+  flex: 1;
+  min-height: 2px;
+  border-radius: 3px 3px 0 0;
+  background: var(--sy-color-primary, #2271b1);
+  opacity: 0.85;
+}
+.synccm-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.synccm-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sy-space-3);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--sy-color-border);
+}
+.synccm-list li:last-child {
+  border-bottom: 0;
+}
+.synccm-fieldrow {
+  display: grid;
+  grid-template-columns: 1fr 160px auto auto;
+  gap: var(--sy-space-2);
+  align-items: center;
+}
+@media (max-width: 782px) {
+  .synccm-fieldrow {
+    grid-template-columns: 1fr;
+  }
+  .synccm-dl {
+    grid-template-columns: 1fr;
+  }
+}
